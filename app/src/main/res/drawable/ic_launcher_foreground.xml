@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top-left corner bracket -->
+    <path
+        android:pathData="M28,42 L28,32 Q28,28 32,28 L42,28"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Top-right corner bracket -->
+    <path
+        android:pathData="M66,28 L76,28 Q80,28 80,32 L80,42"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Bottom-left corner bracket -->
+    <path
+        android:pathData="M28,66 L28,76 Q28,80 32,80 L42,80"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Bottom-right corner bracket -->
+    <path
+        android:pathData="M66,80 L76,80 Q80,80 80,76 L80,66"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Inner QR squares -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,37h13v13h-13z M58,37h13v13h-13z M37,58h13v13h-13z" />
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M40.5,40.5h6v6h-6z M61.5,40.5h6v6h-6z M40.5,61.5h6v6h-6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,58h6v6h-6z M65,65h6v6h-6z M58,66h4v5h-4z M66,58h5v4h-5z" />
+    <!-- Scan laser bar -->
+    <path
+        android:pathData="M23,54 L85,54"
+        android:strokeWidth="3.5"
+        android:strokeColor="#99F6E4"
+        android:strokeLineCap="round" />
+</vector>

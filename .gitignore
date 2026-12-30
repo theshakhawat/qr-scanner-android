@@ -1,0 +1,26 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Signing keys & secrets (NEVER commit these)
+keystore/
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Logs
+*.log
